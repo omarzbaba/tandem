@@ -1,30 +1,40 @@
 {
-  "ranAt": "2026-11-23T17:20:48.307Z",
-  "today": "2026-11-23",
+  "ranAt": "2026-11-30T18:18:55.511Z",
+  "today": "2026-11-30",
   "radiusMiles": 45,
   "counts": {
     "sourcesRegistered": 90,
     "sourcesAttempted": 45,
-    "sourcesFailed": 3,
-    "rawPostings": 2322,
-    "irrelevant": 2057,
-    "duplicates": 23,
+    "sourcesFailed": 6,
+    "rawPostings": 1887,
+    "irrelevant": 1649,
+    "duplicates": 21,
     "expired": 30,
-    "unlocated": 53,
-    "roles": 238,
-    "vascular": 69,
-    "radiology": 169,
-    "newThisRun": 29,
-    "carriedOver": 26,
-    "pairs": 2444,
+    "unlocated": 46,
+    "roles": 239,
+    "vascular": 72,
+    "radiology": 167,
+    "newThisRun": 38,
+    "carriedOver": 52,
+    "pairs": 2538,
     "metros": 55,
-    "togetherMetros": 9
+    "togetherMetros": 6
   },
   "failedSources": [
     {
       "name": "Allina Health",
       "url": "https://allina.wd5.myworkdayjobs.com/External",
-      "error": "HTTP 500"
+      "error": "HTTP 429"
+    },
+    {
+      "name": "Geisinger",
+      "url": "https://jobs.geisinger.org/",
+      "error": "HTTP 429"
+    },
+    {
+      "name": "Intermountain Health",
+      "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers",
+      "error": "HTTP 429"
     },
     {
       "name": "Ochsner Health",
@@ -35,6 +45,11 @@
       "name": "RadWorking.com",
       "url": "https://www.radworking.com/jobs/radiology-jobs.html",
       "error": "HTTP 403"
+    },
+    {
+      "name": "Sanford Health (incl. Marshfield Clinic)",
+      "url": "https://sanfordcareers.com/",
+      "error": "HTTP 429"
     }
   ],
   "emptySources": [

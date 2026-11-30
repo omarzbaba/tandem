@@ -1,317 +1,317 @@
 {
- "today": "2026-11-23",
- "ranAt": "2026-11-23T17:20:48.307Z",
+ "today": "2026-11-30",
+ "ranAt": "2026-11-30T18:18:55.511Z",
  "siteUrl": "https://tandem-rs.vercel.app",
  "counts": {
-  "totalRoles": 238,
-  "newThisRun": 29,
-  "newVascular": 16,
-  "newRadiology": 13,
-  "togetherMetros": 9,
-  "failedSources": 3
+  "totalRoles": 239,
+  "newThisRun": 38,
+  "newVascular": 18,
+  "newRadiology": 20,
+  "togetherMetros": 6,
+  "failedSources": 6
  },
  "newVascular": [
   {
-   "id": "of texas at austin dell::division chief of vascular surgery::austin",
+   "id": "of texas at austin dell school::division chief of vascular surgery::austin",
    "title": "Division Chief of Vascular Surgery",
-   "org": "The University of Texas at Austin Dell Medical Center",
+   "org": "The University of Texas at Austin Dell Medical School",
    "location": "Austin, TX",
    "specialty": "vascular",
    "score": 71,
    "setting": "academic",
-   "postingUrl": "https://www.nejmcareercenter.org/job/1050841/division-chief-of-vascular-surgery/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=of%20texas%20at%20austin%20dell%3A%3Adivision%20chief%20of%20vascular%20surgery%3A%3Aaustin"
+   "postingUrl": "https://careers.jamanetwork.com/job/110743499/division-chief-of-vascular-surgery/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=of%20texas%20at%20austin%20dell%20school%3A%3Adivision%20chief%20of%20vascular%20surgery%3A%3Aaustin"
   },
   {
-   "id": "commonspirit::division chief vascular surgery::omaha",
-   "title": "Division Chief - Vascular Surgery",
-   "org": "CommonSpirit Health",
-   "location": "Omaha, NE",
-   "specialty": "vascular",
-   "score": 65,
-   "setting": "academic",
-   "postingUrl": "https://careers.jamanetwork.com/job/110722304/division-chief-vascular-surgery/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=commonspirit%3A%3Adivision%20chief%20vascular%20surgery%3A%3Aomaha"
-  },
-  {
-   "id": "of texas at austin dell::vascular surgeon::austin",
+   "id": "of texas at austin dell school::vascular surgeon::austin",
    "title": "Vascular Surgeon",
-   "org": "The University of Texas at Austin Dell Medical Center",
+   "org": "The University of Texas at Austin Dell Medical School",
    "location": "Austin, TX",
    "specialty": "vascular",
    "score": 65,
    "setting": "academic",
-   "postingUrl": "https://www.nejmcareercenter.org/job/1050845/vascular-surgeon/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=of%20texas%20at%20austin%20dell%3A%3Avascular%20surgeon%3A%3Aaustin"
+   "postingUrl": "https://careers.jamanetwork.com/job/110743517/vascular-surgeon/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=of%20texas%20at%20austin%20dell%20school%3A%3Avascular%20surgeon%3A%3Aaustin"
   },
   {
-   "id": "wvu medicine::physician vascular surgery ft tmh::south charleston",
-   "title": "Physician - Vascular Surgery FT TMH",
-   "org": "WVU Medicine",
-   "location": "South Charleston, WV",
+   "id": "of texas branch::vascular surgery faculty opportunity assistant or associate professor::galveston",
+   "title": "Vascular Surgery Faculty Opportunity – Assistant or Associate Professor",
+   "org": "University of Texas Medical Branch",
+   "location": "Galveston, TX",
    "specialty": "vascular",
    "score": 65,
    "setting": "academic",
-   "postingUrl": "https://www.nejmcareercenter.org/job/1050461/physician-vascular-surgery-ft-tmh/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=wvu%20medicine%3A%3Aphysician%20vascular%20surgery%20ft%20tmh%3A%3Asouth%20charleston"
+   "postingUrl": "https://www.nejmcareercenter.org/job/1053300/vascular-surgery-faculty-opportunity-assistant-or-associate-professor/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=of%20texas%20branch%3A%3Avascular%20surgery%20faculty%20opportunity%20assistant%20or%20associate%20professor%3A%3Agalveston"
   },
   {
-   "id": "musc::vascular surgery clinical opening musc health columbia medical center::columbia",
-   "title": "Vascular Surgery - Clinical Opening - MUSC Health Columbia Medical Center",
-   "org": "MUSC Health",
-   "location": "Columbia, SC",
-   "specialty": "vascular",
-   "score": 65,
-   "setting": "academic",
-   "postingUrl": "https://www.nejmcareercenter.org/job/1050823/vascular-surgery-clinical-opening-musc-health-columbia-medical-center/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=musc%3A%3Avascular%20surgery%20clinical%20opening%20musc%20health%20columbia%20medical%20center%3A%3Acolumbia"
-  },
-  {
-   "id": "url https careers jamanetwork com job 110742148 vascular surgeon needed at hershel woody williams va in huntington wv trackid 24 amp utm source rss amp utm medium feed amp utm campaign general::department of veterans affairs vascular surgeon needed at the hershel woody williams va medical center in huntington wv::huntington",
-   "title": "Department of Veterans Affairs: Vascular Surgeon needed at the Hershel \"Woody\" Williams VA Medical Center in Huntington , WV",
-   "org": null,
-   "location": "Huntington, WV",
-   "specialty": "vascular",
-   "score": 62,
-   "setting": "government",
-   "postingUrl": "https://careers.jamanetwork.com/job/110742148/vascular-surgeon-needed-at-the-hershel-woody-williams-va-medical-center-in-huntington-wv/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20careers%20jamanetwork%20com%20job%20110742148%20vascular%20surgeon%20needed%20at%20hershel%20woody%20williams%20va%20in%20huntington%20wv%20trackid%2024%20amp%20utm%20source%20rss%20amp%20utm%20medium%20feed%20amp%20utm%20campaign%20general%3A%3Adepartment%20of%20veterans%20affairs%20vascular%20surgeon%20needed%20at%20the%20hershel%20woody%20williams%20va%20medical%20center%20in%20huntington%20wv%3A%3Ahuntington"
-  },
-  {
-   "id": "christus::physician vascular surgery::corpus christi",
-   "title": "Physician Vascular Surgery",
-   "org": "CHRISTUS Health",
-   "location": "Corpus Christi, TX",
-   "specialty": "vascular",
-   "score": 61,
-   "setting": "hospital-employed",
-   "postingUrl": "https://careers.jamanetwork.com/job/110742056/physician-vascular-surgery/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=christus%3A%3Aphysician%20vascular%20surgery%3A%3Acorpus%20christi"
-  },
-  {
-   "id": "url https www nejmcareercenter org job 1051369 vascular surgeon opportunity in beautiful bellingham trackid 1 amp utm source rss amp utm medium feed amp utm campaign general::peacehealth vascular surgeon opportunity in beautiful bellingham::bellingham",
-   "title": "PeaceHealth: Vascular Surgeon Opportunity in Beautiful Bellingham",
-   "org": null,
-   "location": "Bellingham, WA",
-   "specialty": "vascular",
-   "score": 61,
-   "setting": "hospital-employed",
-   "postingUrl": "https://www.nejmcareercenter.org/job/1051369/vascular-surgeon-opportunity-in-beautiful-bellingham/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20www%20nejmcareercenter%20org%20job%201051369%20vascular%20surgeon%20opportunity%20in%20beautiful%20bellingham%20trackid%201%20amp%20utm%20source%20rss%20amp%20utm%20medium%20feed%20amp%20utm%20campaign%20general%3A%3Apeacehealth%20vascular%20surgeon%20opportunity%20in%20beautiful%20bellingham%3A%3Abellingham"
-  },
-  {
-   "id": "sentara::vascular surgery physician sentara martha jefferson hospital::charlottesville",
-   "title": "Vascular Surgery Physician - Sentara Martha Jefferson Hospital",
-   "org": "Sentara Health",
-   "location": "Charlottesville, VA",
-   "specialty": "vascular",
-   "score": 61,
-   "setting": "hospital-employed",
-   "postingUrl": "https://www.nejmcareercenter.org/job/1050121/vascular-surgery-physician-sentara-martha-jefferson-hospital/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=sentara%3A%3Avascular%20surgery%20physician%20sentara%20martha%20jefferson%20hospital%3A%3Acharlottesville"
-  },
-  {
-   "id": "url https www nejmcareercenter org job 1050303 vascular surgeon hybrid or open and endovascular metro tn trackid 1 amp utm source rss amp utm medium feed amp utm campaign general::jackson physician search vascular surgeon hybrid or open and endovascular metro tn::",
+   "id": "url https careers jamanetwork com job 110743576 vascular surgeon hybrid or open and endovascular metro tn trackid 24 amp utm source rss amp utm medium feed amp utm campaign general::jackson physician search vascular surgeon hybrid or open and endovascular metro tn::",
    "title": "Jackson Physician Search: Vascular Surgeon | Hybrid OR, Open and Endovascular | Metro TN",
    "org": null,
    "location": null,
    "specialty": "vascular",
-   "score": 60,
-   "setting": "hospital-employed",
-   "postingUrl": "https://www.nejmcareercenter.org/job/1050303/vascular-surgeon-hybrid-or-open-and-endovascular-metro-tn/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20www%20nejmcareercenter%20org%20job%201050303%20vascular%20surgeon%20hybrid%20or%20open%20and%20endovascular%20metro%20tn%20trackid%201%20amp%20utm%20source%20rss%20amp%20utm%20medium%20feed%20amp%20utm%20campaign%20general%3A%3Ajackson%20physician%20search%20vascular%20surgeon%20hybrid%20or%20open%20and%20endovascular%20metro%20tn%3A%3A"
-  },
-  {
-   "id": "catholic::board::",
-   "title": "Board",
-   "org": "Catholic Health",
-   "location": "Certified Vascular Surgeon Needed for Nassau County, NY",
-   "specialty": "vascular",
-   "score": 59,
-   "setting": "hospital-employed",
-   "postingUrl": "https://careers.jamanetwork.com/job/110742425/board-certified-vascular-surgeon-needed-for-nassau-county-ny/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=catholic%3A%3Aboard%3A%3A"
-  },
-  {
-   "id": "commonspirit::faculty vascular surgeon::omaha",
-   "title": "Faculty Vascular Surgeon",
-   "org": "CommonSpirit Health",
-   "location": "Omaha, NE",
-   "specialty": "vascular",
-   "score": 59,
+   "score": 64,
    "setting": "academic",
-   "postingUrl": "https://careers.jamanetwork.com/job/110722305/faculty-vascular-surgeon/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=commonspirit%3A%3Afaculty%20vascular%20surgeon%3A%3Aomaha"
+   "postingUrl": "https://careers.jamanetwork.com/job/110743576/vascular-surgeon-hybrid-or-open-and-endovascular-metro-tn/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20careers%20jamanetwork%20com%20job%20110743576%20vascular%20surgeon%20hybrid%20or%20open%20and%20endovascular%20metro%20tn%20trackid%2024%20amp%20utm%20source%20rss%20amp%20utm%20medium%20feed%20amp%20utm%20campaign%20general%3A%3Ajackson%20physician%20search%20vascular%20surgeon%20hybrid%20or%20open%20and%20endovascular%20metro%20tn%3A%3A"
+  },
+  {
+   "id": "hartford::vein surgeon vascular surgeon connecticut::norwich",
+   "title": "Vein Surgeon / Vascular Surgeon - Connecticut",
+   "org": "Hartford HealthCare",
+   "location": "Norwich, CT",
+   "specialty": "vascular",
+   "score": 63,
+   "setting": "hospital-employed",
+   "postingUrl": "https://www.nejmcareercenter.org/job/1053330/vein-surgeon-vascular-surgeon-connecticut/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=hartford%3A%3Avein%20surgeon%20vascular%20surgeon%20connecticut%3A%3Anorwich"
+  },
+  {
+   "id": "url https careers jamanetwork com job 110740958 vascular surgery in las vegas nv 700k earning potential private practice trackid 24 amp utm source rss amp utm medium feed amp utm campaign general::jackson physician search vascular surgery in las vegas nv 700k earning potential private practice::las vegas",
+   "title": "Jackson Physician Search: Vascular Surgery in Las Vegas, NV | 700k+ Earning Potential | Private Practice",
+   "org": null,
+   "location": "Las Vegas, NV",
+   "specialty": "vascular",
+   "score": 62,
+   "setting": "private",
+   "postingUrl": "https://careers.jamanetwork.com/job/110740958/vascular-surgery-in-las-vegas-nv-700k-earning-potential-private-practice/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20careers%20jamanetwork%20com%20job%20110740958%20vascular%20surgery%20in%20las%20vegas%20nv%20700k%20earning%20potential%20private%20practice%20trackid%2024%20amp%20utm%20source%20rss%20amp%20utm%20medium%20feed%20amp%20utm%20campaign%20general%3A%3Ajackson%20physician%20search%20vascular%20surgery%20in%20las%20vegas%20nv%20700k%20earning%20potential%20private%20practice%3A%3Alas%20vegas"
+  },
+  {
+   "id": "url https www nejmcareercenter org job 1054797 chief of vascular surgery western montana mountains program development trackid 1 amp utm source rss amp utm medium feed amp utm campaign general::jackson physician search chief of vascular surgery western montana mountains program development::",
+   "title": "Jackson Physician Search: Chief of Vascular Surgery | Western Montana Mountains | Program Development",
+   "org": null,
+   "location": null,
+   "specialty": "vascular",
+   "score": 62,
+   "setting": "private",
+   "postingUrl": "https://www.nejmcareercenter.org/job/1054797/chief-of-vascular-surgery-western-montana-mountains-program-development/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20www%20nejmcareercenter%20org%20job%201054797%20chief%20of%20vascular%20surgery%20western%20montana%20mountains%20program%20development%20trackid%201%20amp%20utm%20source%20rss%20amp%20utm%20medium%20feed%20amp%20utm%20campaign%20general%3A%3Ajackson%20physician%20search%20chief%20of%20vascular%20surgery%20western%20montana%20mountains%20program%20development%3A%3A"
+  },
+  {
+   "id": "multicare::physician vascular surgery::spokane",
+   "title": "Physician - Vascular Surgery",
+   "org": "MultiCare Health System",
+   "location": "Spokane, WA",
+   "specialty": "vascular",
+   "score": 61,
+   "setting": "hospital-employed",
+   "postingUrl": "https://careers.jamanetwork.com/job/110744469/physician-vascular-surgery/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=multicare%3A%3Aphysician%20vascular%20surgery%3A%3Aspokane"
+  },
+  {
+   "id": "christus::physician vascular surgeon::shreveport",
+   "title": "Physician - Vascular Surgeon",
+   "org": "CHRISTUS Health",
+   "location": "Shreveport, LA",
+   "specialty": "vascular",
+   "score": 61,
+   "setting": "hospital-employed",
+   "postingUrl": "https://careers.jamanetwork.com/job/110743573/physician-vascular-surgeon/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=christus%3A%3Aphysician%20vascular%20surgeon%3A%3Ashreveport"
+  },
+  {
+   "id": "now recruitment::vascular surgeon::corpus christi",
+   "title": "Vascular Surgeon",
+   "org": "NOW Healthcare Recruitment",
+   "location": "Corpus Christi, TX",
+   "specialty": "vascular",
+   "score": 61,
+   "setting": "hospital-employed",
+   "postingUrl": "https://www.nejmcareercenter.org/job/1054890/vascular-surgeon/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=now%20recruitment%3A%3Avascular%20surgeon%3A%3Acorpus%20christi"
+  },
+  {
+   "id": "url https www nejmcareercenter org job 1052402 vascular surgeon trackid 1 amp utm source rss amp utm medium feed amp utm campaign general::providence vascular surgeon::missoula",
+   "title": "Providence: Vascular Surgeon",
+   "org": null,
+   "location": "Missoula, MT",
+   "specialty": "vascular",
+   "score": 61,
+   "setting": "hospital-employed",
+   "postingUrl": "https://www.nejmcareercenter.org/job/1052402/vascular-surgeon/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20www%20nejmcareercenter%20org%20job%201052402%20vascular%20surgeon%20trackid%201%20amp%20utm%20source%20rss%20amp%20utm%20medium%20feed%20amp%20utm%20campaign%20general%3A%3Aprovidence%20vascular%20surgeon%3A%3Amissoula"
+  },
+  {
+   "id": "benefis::physician vascular surgeon robust support staff 8 weeks off::great falls",
+   "title": "Physician – Vascular Surgeon – Robust Support Staff, 8 Weeks Off",
+   "org": "Benefis Health System",
+   "location": "Great Falls, MT",
+   "specialty": "vascular",
+   "score": 61,
+   "setting": "hospital-employed",
+   "postingUrl": "https://www.nejmcareercenter.org/job/1010913/physician-vascular-surgeon-robust-support-staff-8-weeks-off/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=benefis%3A%3Aphysician%20vascular%20surgeon%20robust%20support%20staff%208%20weeks%20off%3A%3Agreat%20falls"
   }
  ],
  "newRadiology": [
   {
-   "id": "emory emory::community multispecialty radiologist::atlanta",
-   "title": "Community Multispecialty Radiologist",
-   "org": "Emory Healthcare / Emory University",
-   "location": "Atlanta, GA",
+   "id": "penn state::staff physician general diagnostic radiology::hershey",
+   "title": "Staff Physician - General Diagnostic Radiology",
+   "org": "Penn State Health",
+   "location": "Hershey, PA",
    "specialty": "radiology",
-   "score": 74,
+   "score": 69,
    "setting": "academic",
-   "postingUrl": "https://faculty-emory.icims.com/jobs/170191/login",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=emory%20emory%3A%3Acommunity%20multispecialty%20radiologist%3A%3Aatlanta"
+   "postingUrl": "https://careers.jamanetwork.com/job/110744790/staff-physician-general-diagnostic-radiology/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=penn%20state%3A%3Astaff%20physician%20general%20diagnostic%20radiology%3A%3Ahershey"
   },
   {
-   "id": "emory emory::fully remote abdominal radiologist::atlanta",
-   "title": "Fully Remote Abdominal Radiologist",
+   "id": "emory emory::clinical site director interventional radiology::lithonia",
+   "title": "Clinical Site Director - Interventional Radiology",
    "org": "Emory Healthcare / Emory University",
-   "location": "Atlanta, GA",
+   "location": "Lithonia, GA",
    "specialty": "radiology",
-   "score": 74,
+   "score": 65,
    "setting": "academic",
-   "postingUrl": "https://faculty-emory.icims.com/jobs/171739/login",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=emory%20emory%3A%3Afully%20remote%20abdominal%20radiologist%3A%3Aatlanta"
+   "postingUrl": "https://faculty-emory.icims.com/jobs/161718/login",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=emory%20emory%3A%3Aclinical%20site%20director%20interventional%20radiology%3A%3Alithonia"
   },
   {
-   "id": "defense agency::physician radiology diagnostic gp 0602 14::dover",
-   "title": "Physician (Radiology-Diagnostic) GP-0602-14",
-   "org": "Defense Health Agency",
-   "location": "Dover, DE",
+   "id": "penn state::staff physician radiology::harrisburg",
+   "title": "Staff Physician - Radiology",
+   "org": "Penn State Health",
+   "location": "Harrisburg, PA",
+   "specialty": "radiology",
+   "score": 65,
+   "setting": "private",
+   "postingUrl": "https://careers.jamanetwork.com/job/110744811/staff-physician-radiology/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=penn%20state%3A%3Astaff%20physician%20radiology%3A%3Aharrisburg"
+  },
+  {
+   "id": "mercor::diagnostic radiologist fully remote::new york city",
+   "title": "Diagnostic Radiologist - Fully Remote",
+   "org": "Mercor",
+   "location": "New York City, NY",
+   "specialty": "radiology",
+   "score": 64,
+   "setting": "academic",
+   "postingUrl": "https://www.adzuna.com/details/5886086728?utm_medium=api&utm_source=d24d468b",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=mercor%3A%3Adiagnostic%20radiologist%20fully%20remote%3A%3Anew%20york%20city"
+  },
+  {
+   "id": "veterans administration::physician diagnostic radiologist::",
+   "title": "Physician - Diagnostic Radiologist",
+   "org": "Veterans Health Administration",
+   "location": "US",
    "specialty": "radiology",
    "score": 61,
-   "setting": "hospital-employed",
-   "postingUrl": "https://careers.jamanetwork.com/job/110741336/physician-radiology-diagnostic-gp-0602-14/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=defense%20agency%3A%3Aphysician%20radiology%20diagnostic%20gp%200602%2014%3A%3Adover"
+   "setting": "government",
+   "postingUrl": "https://www.adzuna.com/details/5971111928?utm_medium=api&utm_source=d24d468b",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=veterans%20administration%3A%3Aphysician%20diagnostic%20radiologist%3A%3A"
   },
   {
-   "id": "society of skeletal radiology ssr job opportunities::tennessee orthopaedic alliance msk radiologist::",
-   "title": "Tennessee Orthopaedic Alliance – MSK Radiologist",
-   "org": "Society of Skeletal Radiology (SSR) Job Opportunities",
+   "id": "society of thoracic radiology str jobs and fellowships::som cardiothoracic radiologist m68190 m89556 vcu school of medicine::",
+   "title": "SOM Cardiothoracic Radiologist (M68190 & M89556) – VCU School of Medicine",
+   "org": "Society of Thoracic Radiology (STR) Jobs and Fellowships",
    "location": null,
    "specialty": "radiology",
-   "score": 57,
-   "setting": "private",
-   "postingUrl": "https://skeletalrad.org/tennessee-orthopaedic-alliance-msk-radiologist/",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=society%20of%20skeletal%20radiology%20ssr%20job%20opportunities%3A%3Atennessee%20orthopaedic%20alliance%20msk%20radiologist%3A%3A"
+   "score": 59,
+   "setting": "academic",
+   "postingUrl": "https://thoracicrad.org/?p=6102",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=society%20of%20thoracic%20radiology%20str%20jobs%20and%20fellowships%3A%3Asom%20cardiothoracic%20radiologist%20m68190%20m89556%20vcu%20school%20of%20medicine%3A%3A"
   },
   {
-   "id": "society of skeletal radiology ssr job opportunities::radia ed msk teleradiology::",
-   "title": "Radia – ED/MSK Teleradiology",
-   "org": "Society of Skeletal Radiology (SSR) Job Opportunities",
-   "location": "Remote",
+   "id": "oregon and science::attending radiologist::",
+   "title": "Attending Radiologist",
+   "org": "Oregon Health and Science University",
+   "location": null,
+   "specialty": "radiology",
+   "score": 58,
+   "setting": "academic",
+   "postingUrl": "https://skeletalrad.org/oregon-health-and-science-university-attending-radiologist-2/",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=oregon%20and%20science%3A%3Aattending%20radiologist%3A%3A"
+  },
+  {
+   "id": "of california san francisco::msk radiologist::",
+   "title": "MSK Radiologist",
+   "org": "University of California San Francisco",
+   "location": null,
+   "specialty": "radiology",
+   "score": 58,
+   "setting": "academic",
+   "postingUrl": "https://skeletalrad.org/university-of-california-san-francisco-msk-radiologist/",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=of%20california%20san%20francisco%3A%3Amsk%20radiologist%3A%3A"
+  },
+  {
+   "id": "united states government::physician diagnostic radiologist::new york city",
+   "title": "Physician - Diagnostic Radiologist",
+   "org": "United States Government",
+   "location": "New York City, NY",
    "specialty": "radiology",
    "score": 57,
-   "setting": "private",
-   "postingUrl": "https://skeletalrad.org/radia-ed-msk-teleradiology/",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=society%20of%20skeletal%20radiology%20ssr%20job%20opportunities%3A%3Aradia%20ed%20msk%20teleradiology%3A%3A"
+   "setting": "government",
+   "postingUrl": "https://www.adzuna.com/details/5886473436?utm_medium=api&utm_source=d24d468b",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=united%20states%20government%3A%3Aphysician%20diagnostic%20radiologist%3A%3Anew%20york%20city"
   },
   {
-   "id": "mediclinic parkview::specialist radiologist night::dubai",
-   "title": "Specialist Radiologist (Night)",
-   "org": "Mediclinic Parkview Hospital",
-   "location": "Dubai, AE",
-   "specialty": "radiology",
-   "score": 57,
-   "setting": "hospital-employed",
-   "postingUrl": "https://careers.mediclinic.com/MiddleEast/job/Mediclinic-Parkview-Hospital-Specialist-Radiologist-%28Night%29-Duba-505004/1458764533/",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=mediclinic%20parkview%3A%3Aspecialist%20radiologist%20night%3A%3Adubai"
-  },
-  {
-   "id": "geisinger::breast imaging radiologist 1 week on 1 week off::wilkes barre",
-   "title": "Breast Imaging Radiologist - 1 week on / 1 week off",
-   "org": "Geisinger",
-   "location": "Wilkes-Barre, PA",
+   "id": "penn state::division chief cardiovascular and interventional radiology psh milton s hershey medical::hershey",
+   "title": "Division Chief - Cardiovascular and Interventional Radiology | PSH Milton S. Hershey Medical",
+   "org": "Penn State Health",
+   "location": "Hershey, PA",
    "specialty": "radiology",
    "score": 56,
    "setting": "hospital-employed",
-   "postingUrl": "https://geisinger.wd5.myworkdayjobs.com/GeisingerExternal/job/Wilkes-Barre-PA/Breast-Imaging-Radiologist---1-week-on---1-week-off_R-14236",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=geisinger%3A%3Abreast%20imaging%20radiologist%201%20week%20on%201%20week%20off%3A%3Awilkes%20barre"
+   "postingUrl": "https://careers.jamanetwork.com/job/110744683/division-chief-cardiovascular-and-interventional-radiology-psh-milton-s-hershey-medical/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=penn%20state%3A%3Adivision%20chief%20cardiovascular%20and%20interventional%20radiology%20psh%20milton%20s%20hershey%20medical%3A%3Ahershey"
   },
   {
-   "id": "healthyes staffing network::diagnostic radiologist::",
-   "title": "Diagnostic Radiologist",
-   "org": "HealthYes Staffing Network",
-   "location": "Yellville, Marion County",
+   "id": "penn state::breast imaging radiologist prn::hershey",
+   "title": "Breast Imaging Radiologist - PRN",
+   "org": "Penn State Health",
+   "location": "Hershey, PA",
    "specialty": "radiology",
-   "score": 55,
+   "score": 56,
    "setting": "hospital-employed",
-   "postingUrl": "https://www.adzuna.com/land/ad/5975781897?se=WFfBLmLn8RGe7utYGZG6Kw&utm_medium=api&utm_source=d24d468b&v=1122035A5052E495EC5E411EEC3CC7623343F1B8",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=healthyes%20staffing%20network%3A%3Adiagnostic%20radiologist%3A%3A"
+   "postingUrl": "https://careers.jamanetwork.com/job/110744668/breast-imaging-radiologist-prn/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=penn%20state%3A%3Abreast%20imaging%20radiologist%20prn%3A%3Ahershey"
   },
   {
-   "id": "hatch global search::diagnostic radiologist ooj 32833::",
-   "title": "Diagnostic Radiologist OOJ - 32833",
-   "org": "Hatch Global Search",
-   "location": "Remote",
+   "id": "comphealth::physician radiology kentucky permanent general diagnostic radiologist position with light ir procedures in southwest kentucky job::",
+   "title": "Physician / Radiology / Kentucky / Permanent / General Diagnostic Radiologist Position with Light IR Procedures in Southwest Kentucky Job",
+   "org": "CompHealth.",
+   "location": "Bowling Green, Warren County",
    "specialty": "radiology",
-   "score": 55,
+   "score": 56,
    "setting": "hospital-employed",
-   "postingUrl": "https://www.adzuna.com/land/ad/5961078642?se=PuUpL2Ln8RG3zLJlt5Bd9g&utm_medium=api&utm_source=d24d468b&v=63BF0CA90F888A663B04F35FFEB56FF28E211303",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=hatch%20global%20search%3A%3Adiagnostic%20radiologist%20ooj%2032833%3A%3A"
-  },
-  {
-   "id": "veterans administration::diagnostic radiologist::",
-   "title": "Diagnostic Radiologist",
-   "org": "Veterans Health Administration",
-   "location": "Fayetteville, Cumberland County",
-   "specialty": "radiology",
-   "score": 50,
-   "setting": "government",
-   "postingUrl": "https://www.adzuna.com/details/5905091233?utm_medium=api&utm_source=d24d468b",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=veterans%20administration%3A%3Adiagnostic%20radiologist%3A%3A"
-  },
-  {
-   "id": "mass general brigham::emergency radiologist::",
-   "title": "Emergency Radiologist",
-   "org": "Mass General Brigham",
-   "location": "Boston-MA",
-   "specialty": "radiology",
-   "score": 49,
-   "setting": "hospital-employed",
-   "postingUrl": "https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal/job/Boston-MA/Emergency-Radiologist_RQ4086717",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=mass%20general%20brigham%3A%3Aemergency%20radiologist%3A%3A"
-  },
-  {
-   "id": "trinity::physician diagnostic radiologist::",
-   "title": "Physician (Diagnostic Radiologist)",
-   "org": "Trinity Health",
-   "location": "Silver Spring, Maryland, 20910",
-   "specialty": "radiology",
-   "score": 44,
-   "setting": "hospital-employed",
-   "postingUrl": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Silver-Spring-Maryland/Physician--Diagnostic-Radiologist-_00609307/apply",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=trinity%3A%3Aphysician%20diagnostic%20radiologist%3A%3A"
+   "postingUrl": "https://www.adzuna.com/land/ad/5961042418?se=pPSTgOrs8RGc2a3of4UxHQ&utm_medium=api&utm_source=d24d468b&v=3986F9CCDE7BC6E7A58D207659C53BCDEB416C1E",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=comphealth%3A%3Aphysician%20radiology%20kentucky%20permanent%20general%20diagnostic%20radiologist%20position%20with%20light%20ir%20procedures%20in%20southwest%20kentucky%20job%3A%3A"
   }
  ],
  "topTogether": [
   {
-   "label": "Parkersburg, WV",
-   "score": 71,
-   "vascularCount": 1,
-   "radiologyCount": 1,
-   "sameOrg": true
-  },
-  {
-   "label": "Abu Dhabi, UAE",
-   "score": 68,
-   "vascularCount": 1,
-   "radiologyCount": 3,
-   "sameOrg": true
-  },
-  {
    "label": "Austin, TX",
-   "score": 66,
-   "vascularCount": 2,
+   "score": 65,
+   "vascularCount": 4,
    "radiologyCount": 2,
    "sameOrg": false
   },
   {
-   "label": "Oklahoma City, OK",
-   "score": 66,
+   "label": "Cleveland, OH",
+   "score": 63,
    "vascularCount": 1,
    "radiologyCount": 1,
+   "sameOrg": false
+  },
+  {
+   "label": "Wilkes-Barre, PA",
+   "score": 62,
+   "vascularCount": 3,
+   "radiologyCount": 7,
    "sameOrg": true
   },
   {
    "label": "Jacksonville, FL",
-   "score": 63,
+   "score": 62,
    "vascularCount": 1,
    "radiologyCount": 4,
+   "sameOrg": false
+  },
+  {
+   "label": "New York City, NY",
+   "score": 56,
+   "vascularCount": 2,
+   "radiologyCount": 2,
    "sameOrg": false
   }
  ]
