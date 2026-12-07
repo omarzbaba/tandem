@@ -1,23 +1,23 @@
 {
-  "ranAt": "2026-11-30T18:18:55.511Z",
-  "today": "2026-11-30",
+  "ranAt": "2026-12-07T18:24:04.472Z",
+  "today": "2026-12-07",
   "radiusMiles": 45,
   "counts": {
     "sourcesRegistered": 90,
     "sourcesAttempted": 45,
-    "sourcesFailed": 6,
-    "rawPostings": 1887,
-    "irrelevant": 1649,
-    "duplicates": 21,
+    "sourcesFailed": 4,
+    "rawPostings": 2140,
+    "irrelevant": 1874,
+    "duplicates": 25,
     "expired": 30,
-    "unlocated": 46,
-    "roles": 239,
-    "vascular": 72,
-    "radiology": 167,
-    "newThisRun": 38,
-    "carriedOver": 52,
-    "pairs": 2538,
-    "metros": 55,
+    "unlocated": 72,
+    "roles": 222,
+    "vascular": 69,
+    "radiology": 153,
+    "newThisRun": 34,
+    "carriedOver": 11,
+    "pairs": 2449,
+    "metros": 54,
     "togetherMetros": 6
   },
   "failedSources": [
@@ -32,24 +32,14 @@
       "error": "HTTP 429"
     },
     {
-      "name": "Intermountain Health",
-      "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers",
-      "error": "HTTP 429"
-    },
-    {
-      "name": "Ochsner Health",
-      "url": "https://careers.ochsner.org/",
+      "name": "Mass General Brigham",
+      "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal",
       "error": "HTTP 429"
     },
     {
       "name": "RadWorking.com",
       "url": "https://www.radworking.com/jobs/radiology-jobs.html",
       "error": "HTTP 403"
-    },
-    {
-      "name": "Sanford Health (incl. Marshfield Clinic)",
-      "url": "https://sanfordcareers.com/",
-      "error": "HTTP 429"
     }
   ],
   "emptySources": [
