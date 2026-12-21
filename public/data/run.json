@@ -1,23 +1,23 @@
 {
-  "ranAt": "2026-12-15T00:27:55.888Z",
-  "today": "2026-12-15",
+  "ranAt": "2026-12-21T14:11:22.198Z",
+  "today": "2026-12-21",
   "radiusMiles": 45,
   "counts": {
     "sourcesRegistered": 90,
     "sourcesAttempted": 45,
-    "sourcesFailed": 4,
-    "rawPostings": 2159,
-    "irrelevant": 1885,
-    "duplicates": 29,
+    "sourcesFailed": 8,
+    "rawPostings": 2078,
+    "irrelevant": 1833,
+    "duplicates": 19,
     "expired": 31,
-    "unlocated": 71,
-    "roles": 237,
-    "vascular": 74,
-    "radiology": 163,
-    "newThisRun": 48,
-    "carriedOver": 23,
-    "pairs": 2390,
-    "metros": 53,
+    "unlocated": 53,
+    "roles": 250,
+    "vascular": 70,
+    "radiology": 180,
+    "newThisRun": 49,
+    "carriedOver": 55,
+    "pairs": 3219,
+    "metros": 50,
     "togetherMetros": 5
   },
   "failedSources": [
@@ -27,9 +27,24 @@
       "error": "HTTP 429"
     },
     {
+      "name": "Emory Healthcare / Emory University",
+      "url": "https://careers.emory.edu/",
+      "error": "fetch failed"
+    },
+    {
       "name": "Geisinger",
       "url": "https://jobs.geisinger.org/",
       "error": "HTTP 429"
+    },
+    {
+      "name": "Mass General Brigham",
+      "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal",
+      "error": "HTTP 429"
+    },
+    {
+      "name": "Novant Health",
+      "url": "https://jobs.novanthealth.org/careers-home",
+      "error": "fetch failed"
     },
     {
       "name": "Ochsner Health",
@@ -40,6 +55,11 @@
       "name": "RadWorking.com",
       "url": "https://www.radworking.com/jobs/radiology-jobs.html",
       "error": "HTTP 403"
+    },
+    {
+      "name": "Sanford Health (incl. Marshfield Clinic)",
+      "url": "https://sanfordcareers.com/",
+      "error": "HTTP 429"
     }
   ],
   "emptySources": [
