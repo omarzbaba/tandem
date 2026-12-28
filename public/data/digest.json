@@ -1,297 +1,268 @@
 {
- "today": "2026-12-21",
- "ranAt": "2026-12-21T14:11:22.198Z",
+ "today": "2026-12-28",
+ "ranAt": "2026-12-28T15:32:05.744Z",
  "siteUrl": "https://tandem-rs.vercel.app",
  "counts": {
-  "totalRoles": 250,
-  "newThisRun": 49,
-  "newVascular": 15,
-  "newRadiology": 34,
-  "togetherMetros": 5,
-  "failedSources": 8
+  "totalRoles": 215,
+  "newThisRun": 24,
+  "newVascular": 14,
+  "newRadiology": 10,
+  "togetherMetros": 4,
+  "failedSources": 9
  },
  "newVascular": [
   {
-   "id": "url https careers jamanetwork com job 110750022 assistant associate professor of surgery vascular surgeon trackid 24 amp utm source rss amp utm medium feed amp utm campaign general::ucsf assistant associate professor of surgery vascular surgeon::san francisco",
-   "title": "UCSF: Assistant/Associate Professor of Surgery – Vascular Surgeon",
-   "org": null,
-   "location": "San Francisco, CA",
-   "specialty": "vascular",
-   "score": 65,
-   "setting": "academic",
-   "postingUrl": "https://careers.jamanetwork.com/job/110750022/assistant-associate-professor-of-surgery-vascular-surgeon/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20careers%20jamanetwork%20com%20job%20110750022%20assistant%20associate%20professor%20of%20surgery%20vascular%20surgeon%20trackid%2024%20amp%20utm%20source%20rss%20amp%20utm%20medium%20feed%20amp%20utm%20campaign%20general%3A%3Aucsf%20assistant%20associate%20professor%20of%20surgery%20vascular%20surgeon%3A%3Asan%20francisco"
-  },
-  {
-   "id": "of texas at austin dell::vascular surgeon::austin",
+   "id": "tufts medicine::vascular surgeon::boston",
    "title": "Vascular Surgeon",
-   "org": "The University of Texas at Austin Dell Medical Center",
-   "location": "Austin, TX",
+   "org": "Tufts Medicine",
+   "location": "Boston, MA",
    "specialty": "vascular",
    "score": 65,
    "setting": "academic",
-   "postingUrl": "https://www.nejmcareercenter.org/job/1062177/vascular-surgeon/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=of%20texas%20at%20austin%20dell%3A%3Avascular%20surgeon%3A%3Aaustin"
+   "postingUrl": "https://www.nejmcareercenter.org/job/1065372/vascular-surgeon/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=tufts%20medicine%3A%3Avascular%20surgeon%3A%3Aboston"
   },
   {
-   "id": "aultman::employed vascular surgery opportunity northeast ohio::canton",
-   "title": "Employed Vascular Surgery Opportunity – Northeast Ohio",
-   "org": "Aultman Hospital",
-   "location": "Canton, OH",
+   "id": "duke::duke comprehensive vascular surgeon::durham",
+   "title": "Duke Comprehensive Vascular Surgeon",
+   "org": "Duke Health",
+   "location": "Durham, NC",
    "specialty": "vascular",
-   "score": 64,
+   "score": 65,
+   "setting": "academic",
+   "postingUrl": "https://www.nejmcareercenter.org/job/1064983/duke-comprehensive-vascular-surgeon/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=duke%3A%3Aduke%20comprehensive%20vascular%20surgeon%3A%3Adurham"
+  },
+  {
+   "id": "practicematch inhouse::vascular capitol cardiology associates vascular surgeon in silver spring maryland::",
+   "title": "Vascular, Capitol Cardiology Associates | Vascular Surgeon in Silver Spring, Maryland",
+   "org": "PracticeMatch InHouse",
+   "location": "US",
+   "specialty": "vascular",
+   "score": 63,
    "setting": "private",
-   "postingUrl": "https://careers.jamanetwork.com/job/110750930/employed-vascular-surgery-opportunity-northeast-ohio/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=aultman%3A%3Aemployed%20vascular%20surgery%20opportunity%20northeast%20ohio%3A%3Acanton"
+   "postingUrl": "https://www.adzuna.com/land/ad/6020181170?se=HOKwx9MC8hG9T98GgRMdPQ&utm_medium=api&utm_source=d24d468b&v=BF07362AE8632954996D186DD35C1505952F954B",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=practicematch%20inhouse%3A%3Avascular%20capitol%20cardiology%20associates%20vascular%20surgeon%20in%20silver%20spring%20maryland%3A%3A"
   },
   {
-   "id": "url https careers jamanetwork com job 110749809 vascular surgery trackid 24 amp utm source rss amp utm medium feed amp utm campaign general::kaiser permanente southern california permanente medical group vascular surgery::antelope",
-   "title": "Kaiser Permanente – Southern California Permanente Medical Group: Vascular Surgery",
+   "id": "practicematch inhouse::vascular florida cardiovascular partners vascular surgeon in port st lucie florida::",
+   "title": "Vascular, Florida Cardiovascular Partners | Vascular Surgeon in Port St. Lucie, Florida",
+   "org": "PracticeMatch InHouse",
+   "location": "US",
+   "specialty": "vascular",
+   "score": 63,
+   "setting": "private",
+   "postingUrl": "https://www.adzuna.com/land/ad/6018775763?se=lnhKyNMC8hGvTfeghgEP_w&utm_medium=api&utm_source=d24d468b&v=0A5FE1EA13158534197E5D7E5F80018EDE126CA8",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=practicematch%20inhouse%3A%3Avascular%20florida%20cardiovascular%20partners%20vascular%20surgeon%20in%20port%20st%20lucie%20florida%3A%3A"
+  },
+  {
+   "id": "url https careers jamanetwork com job 110751887 physician vascular surgeon trackid 24 amp utm source rss amp utm medium feed amp utm campaign general::department of veterans affairs physician vascular surgeon::houston",
+   "title": "Department of Veterans Affairs: Physician- Vascular Surgeon",
    "org": null,
-   "location": "Antelope, CA",
+   "location": "Houston, TX",
    "specialty": "vascular",
    "score": 62,
-   "setting": "hospital-employed",
-   "postingUrl": "https://careers.jamanetwork.com/job/110749809/vascular-surgery/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20careers%20jamanetwork%20com%20job%20110749809%20vascular%20surgery%20trackid%2024%20amp%20utm%20source%20rss%20amp%20utm%20medium%20feed%20amp%20utm%20campaign%20general%3A%3Akaiser%20permanente%20southern%20california%20permanente%20medical%20group%20vascular%20surgery%3A%3Aantelope"
+   "setting": "government",
+   "postingUrl": "https://careers.jamanetwork.com/job/110751887/physician-vascular-surgeon-/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20careers%20jamanetwork%20com%20job%20110751887%20physician%20vascular%20surgeon%20trackid%2024%20amp%20utm%20source%20rss%20amp%20utm%20medium%20feed%20amp%20utm%20campaign%20general%3A%3Adepartment%20of%20veterans%20affairs%20physician%20vascular%20surgeon%3A%3Ahouston"
   },
   {
-   "id": "url https careers jamanetwork com job 110749808 vascular surgery trackid 24 amp utm source rss amp utm medium feed amp utm campaign general::kaiser permanente southern california permanente medical group vascular surgery::woodland",
-   "title": "Kaiser Permanente – Southern California Permanente Medical Group: Vascular Surgery",
-   "org": null,
-   "location": "Woodland, CA",
-   "specialty": "vascular",
-   "score": 62,
-   "setting": "hospital-employed",
-   "postingUrl": "https://careers.jamanetwork.com/job/110749808/vascular-surgery/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20careers%20jamanetwork%20com%20job%20110749808%20vascular%20surgery%20trackid%2024%20amp%20utm%20source%20rss%20amp%20utm%20medium%20feed%20amp%20utm%20campaign%20general%3A%3Akaiser%20permanente%20southern%20california%20permanente%20medical%20group%20vascular%20surgery%3A%3Awoodland"
-  },
-  {
-   "id": "corewell::physician vascular surgeon::grand rapids",
-   "title": "Physician - Vascular Surgeon",
-   "org": "Corewell Health",
-   "location": "Grand Rapids, MI",
+   "id": "christus::physician vascular surgery::corpus christi",
+   "title": "Physician Vascular Surgery",
+   "org": "CHRISTUS Health",
+   "location": "Corpus Christi, TX",
    "specialty": "vascular",
    "score": 61,
    "setting": "hospital-employed",
-   "postingUrl": "https://spectrumhealth.wd5.myworkdayjobs.com/CorewellHealthCareers/job/Grand-Rapids-MI/Physician---Vascular-Surgeon---Grand-Rapids--Michigan_R228440/apply",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=corewell%3A%3Aphysician%20vascular%20surgeon%3A%3Agrand%20rapids"
+   "postingUrl": "https://careers.jamanetwork.com/job/110751571/physician-vascular-surgery/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=christus%3A%3Aphysician%20vascular%20surgery%3A%3Acorpus%20christi"
   },
   {
-   "id": "dartmouth::vascular surgeon::nashua",
+   "id": "intermountain::vascular surgeon::grand junction",
    "title": "Vascular Surgeon",
-   "org": "Dartmouth Health",
-   "location": "Nashua, NH",
+   "org": "Intermountain Health",
+   "location": "Grand Junction, CO",
    "specialty": "vascular",
    "score": 61,
    "setting": "hospital-employed",
-   "postingUrl": "https://www.nejmcareercenter.org/job/1062472/vascular-surgeon/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=dartmouth%3A%3Avascular%20surgeon%3A%3Anashua"
+   "postingUrl": "https://www.nejmcareercenter.org/job/1065452/vascular-surgeon/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=intermountain%3A%3Avascular%20surgeon%3A%3Agrand%20junction"
   },
   {
-   "id": "optimum permanent placement services::vascular surgeon position in memphis tn comprehensive sign on relocation bonus::memphis",
-   "title": "Vascular Surgeon Position in Memphis, TN | Comprehensive Sign-On & Relocation Bonus",
-   "org": "Optimum Permanent Placement Services",
-   "location": "Memphis, TN",
+   "id": "now recruitment::vascular surgeon::houston",
+   "title": "Vascular Surgeon",
+   "org": "NOW Healthcare Recruitment",
+   "location": "Houston, TX",
    "specialty": "vascular",
    "score": 61,
    "setting": "hospital-employed",
-   "postingUrl": "https://www.nejmcareercenter.org/job/1061557/vascular-surgeon-position-in-memphis-tn-comprehensive-sign-on-and-relocation-bonus/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=optimum%20permanent%20placement%20services%3A%3Avascular%20surgeon%20position%20in%20memphis%20tn%20comprehensive%20sign%20on%20relocation%20bonus%3A%3Amemphis"
+   "postingUrl": "https://www.nejmcareercenter.org/job/1065578/vascular-surgeon/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=now%20recruitment%3A%3Avascular%20surgeon%3A%3Ahouston"
   },
   {
-   "id": "url https careers jamanetwork com job 110745441 vascular surgery west texas metro unlimited pto after 2 years limited call trackid 24 amp utm source rss amp utm medium feed amp utm campaign general::jackson physician search vascular surgery west texas metro unlimited pto after 2 years limited call::el paso",
-   "title": "Jackson Physician Search: Vascular Surgery | West Texas Metro | Unlimited PTO After 2 Years | Limited Call",
+   "id": "duke::vascular surgeon opportunity duke raleigh hospital::raleigh",
+   "title": "Vascular Surgeon Opportunity - Duke Raleigh Hospital",
+   "org": "Duke Health",
+   "location": "Raleigh, NC",
+   "specialty": "vascular",
+   "score": 61,
+   "setting": "hospital-employed",
+   "postingUrl": "https://www.nejmcareercenter.org/job/1062518/vascular-surgeon-opportunity-duke-raleigh-hospital/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=duke%3A%3Avascular%20surgeon%20opportunity%20duke%20raleigh%20hospital%3A%3Araleigh"
+  },
+  {
+   "id": "benefis::physician vascular surgeon robust support staff 8 weeks off::great falls",
+   "title": "Physician – Vascular Surgeon – Robust Support Staff, 8 Weeks Off",
+   "org": "Benefis Health System",
+   "location": "Great Falls, MT",
+   "specialty": "vascular",
+   "score": 61,
+   "setting": "hospital-employed",
+   "postingUrl": "https://www.nejmcareercenter.org/job/1053274/physician-vascular-surgeon-robust-support-staff-8-weeks-off/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=benefis%3A%3Aphysician%20vascular%20surgeon%20robust%20support%20staff%208%20weeks%20off%3A%3Agreat%20falls"
+  },
+  {
+   "id": "url https careers jamanetwork com job 110742148 vascular surgeon needed at hershel woody williams va in huntington wv trackid 24 amp utm source rss amp utm medium feed amp utm campaign general::department of veterans affairs vascular surgeon needed at the hershel woody williams va medical center in huntington wv::huntington",
+   "title": "Department of Veterans Affairs: Vascular Surgeon needed at the Hershel \"Woody\" Williams VA Medical Center in Huntington , WV",
    "org": null,
-   "location": "El Paso, TX",
+   "location": "Huntington, WV",
+   "specialty": "vascular",
+   "score": 60,
+   "setting": "government",
+   "postingUrl": "https://careers.jamanetwork.com/job/110742148/vascular-surgeon-needed-at-the-hershel-woody-williams-va-medical-center-in-huntington-wv/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20careers%20jamanetwork%20com%20job%20110742148%20vascular%20surgeon%20needed%20at%20hershel%20woody%20williams%20va%20in%20huntington%20wv%20trackid%2024%20amp%20utm%20source%20rss%20amp%20utm%20medium%20feed%20amp%20utm%20campaign%20general%3A%3Adepartment%20of%20veterans%20affairs%20vascular%20surgeon%20needed%20at%20the%20hershel%20woody%20williams%20va%20medical%20center%20in%20huntington%20wv%3A%3Ahuntington"
+  },
+  {
+   "id": "lancesoft::vascular surgeon 300k 400k::new york city",
+   "title": "Vascular Surgeon - $300K-$400K",
+   "org": "Lancesoft INC",
+   "location": "New York City, NY",
    "specialty": "vascular",
    "score": 60,
    "setting": "hospital-employed",
-   "postingUrl": "https://careers.jamanetwork.com/job/110745441/vascular-surgery-west-texas-metro-unlimited-pto-after-2-years-limited-call/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20careers%20jamanetwork%20com%20job%20110745441%20vascular%20surgery%20west%20texas%20metro%20unlimited%20pto%20after%202%20years%20limited%20call%20trackid%2024%20amp%20utm%20source%20rss%20amp%20utm%20medium%20feed%20amp%20utm%20campaign%20general%3A%3Ajackson%20physician%20search%20vascular%20surgery%20west%20texas%20metro%20unlimited%20pto%20after%202%20years%20limited%20call%3A%3Ael%20paso"
-  },
-  {
-   "id": "url https careers jamanetwork com job 110749810 vascular surgery trackid 24 amp utm source rss amp utm medium feed amp utm campaign general::kaiser permanente southern california permanente medical group vascular surgery::",
-   "title": "Kaiser Permanente – Southern California Permanente Medical Group: Vascular Surgery",
-   "org": null,
-   "location": null,
-   "specialty": "vascular",
-   "score": 54,
-   "setting": "hospital-employed",
-   "postingUrl": "https://careers.jamanetwork.com/job/110749810/vascular-surgery/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20careers%20jamanetwork%20com%20job%20110749810%20vascular%20surgery%20trackid%2024%20amp%20utm%20source%20rss%20amp%20utm%20medium%20feed%20amp%20utm%20campaign%20general%3A%3Akaiser%20permanente%20southern%20california%20permanente%20medical%20group%20vascular%20surgery%3A%3A"
-  },
-  {
-   "id": "url https www nejmcareercenter org job 1063227 vascular surgery no call no trauma 600k indianapolis suburb trackid 1 amp utm source rss amp utm medium feed amp utm campaign general::jackson physician search vascular surgery no call no trauma 600k indianapolis suburb::",
-   "title": "Jackson Physician Search: Vascular Surgery | No Call | No Trauma | $600K+ | Indianapolis Suburb",
-   "org": null,
-   "location": null,
-   "specialty": "vascular",
-   "score": 54,
-   "setting": "hospital-employed",
-   "postingUrl": "https://www.nejmcareercenter.org/job/1063227/vascular-surgery-no-call-no-trauma-600k-indianapolis-suburb/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20www%20nejmcareercenter%20org%20job%201063227%20vascular%20surgery%20no%20call%20no%20trauma%20600k%20indianapolis%20suburb%20trackid%201%20amp%20utm%20source%20rss%20amp%20utm%20medium%20feed%20amp%20utm%20campaign%20general%3A%3Ajackson%20physician%20search%20vascular%20surgery%20no%20call%20no%20trauma%20600k%20indianapolis%20suburb%3A%3A"
-  },
-  {
-   "id": "url https www nejmcareercenter org job 1062008 vascular surgery west texas metro unlimited pto after 2 years limited call trackid 1 amp utm source rss amp utm medium feed amp utm campaign general::jackson physician search vascular surgery west texas metro unlimited pto after 2 years limited call::",
-   "title": "Jackson Physician Search: Vascular Surgery | West Texas Metro | Unlimited PTO After 2 Years | Limited Call",
-   "org": null,
-   "location": null,
-   "specialty": "vascular",
-   "score": 54,
-   "setting": "hospital-employed",
-   "postingUrl": "https://www.nejmcareercenter.org/job/1062008/vascular-surgery-west-texas-metro-unlimited-pto-after-2-years-limited-call/?TrackID=1&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20www%20nejmcareercenter%20org%20job%201062008%20vascular%20surgery%20west%20texas%20metro%20unlimited%20pto%20after%202%20years%20limited%20call%20trackid%201%20amp%20utm%20source%20rss%20amp%20utm%20medium%20feed%20amp%20utm%20campaign%20general%3A%3Ajackson%20physician%20search%20vascular%20surgery%20west%20texas%20metro%20unlimited%20pto%20after%202%20years%20limited%20call%3A%3A"
+   "postingUrl": "https://www.adzuna.com/land/ad/5995010797?se=HOKwx9MC8hG9T98GgRMdPQ&utm_medium=api&utm_source=d24d468b&v=1DBBA73E464AA3D1C01E3A31CEFE1ABF891EB3ED",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=lancesoft%3A%3Avascular%20surgeon%20300k%20400k%3A%3Anew%20york%20city"
   }
  ],
  "newRadiology": [
   {
-   "id": "mercor::diagnostic radiologist fully remote::new york city",
-   "title": "Diagnostic Radiologist - Fully Remote",
-   "org": "Mercor",
-   "location": "New York City, NY",
+   "id": "society of thoracic radiology str jobs and fellowships::cardiothoracic radiologist mayo clinic phoenix az::phoenix",
+   "title": "Cardiothoracic Radiologist – Mayo Clinic, Phoenix, AZ",
+   "org": "Society of Thoracic Radiology (STR) Jobs and Fellowships",
+   "location": "Phoenix, AZ",
    "specialty": "radiology",
-   "score": 62,
+   "score": 66,
    "setting": "academic",
-   "postingUrl": "https://www.adzuna.com/details/5886086728?utm_medium=api&utm_source=d24d468b",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=mercor%3A%3Adiagnostic%20radiologist%20fully%20remote%3A%3Anew%20york%20city"
+   "postingUrl": "https://thoracicrad.org/?p=6118",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=society%20of%20thoracic%20radiology%20str%20jobs%20and%20fellowships%3A%3Acardiothoracic%20radiologist%20mayo%20clinic%20phoenix%20az%3A%3Aphoenix"
   },
   {
-   "id": "society of skeletal radiology ssr job opportunities::canada diagnostic centres general radiologist::",
-   "title": "Canada Diagnostic Centres – General Radiologist",
-   "org": "Society of Skeletal Radiology (SSR) Job Opportunities",
-   "location": null,
+   "id": "seha abu dhabi services oracle cloud recruiting::specialist radiology breast imaging::abu dhabi",
+   "title": "Specialist Radiology (Breast Imaging)",
+   "org": "SEHA — Abu Dhabi Health Services (Oracle Cloud Recruiting)",
+   "location": "Abu Dhabi, AE",
    "specialty": "radiology",
    "score": 61,
-   "setting": "private",
-   "postingUrl": "https://skeletalrad.org/canada-diagnostic-centres-general-radiologist/",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=society%20of%20skeletal%20radiology%20ssr%20job%20opportunities%3A%3Acanada%20diagnostic%20centres%20general%20radiologist%3A%3A"
+   "setting": "hospital-employed",
+   "postingUrl": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=seha%20abu%20dhabi%20services%20oracle%20cloud%20recruiting%3A%3Aspecialist%20radiology%20breast%20imaging%3A%3Aabu%20dhabi"
   },
   {
-   "id": "optigy::diagnostic radiologist md do::",
-   "title": "Diagnostic Radiologist MD/DO",
+   "id": "seha abu dhabi services oracle cloud recruiting::consultant radiology breast imaging::abu dhabi",
+   "title": "Consultant Radiology (Breast Imaging)",
+   "org": "SEHA — Abu Dhabi Health Services (Oracle Cloud Recruiting)",
+   "location": "Abu Dhabi, AE",
+   "specialty": "radiology",
+   "score": 61,
+   "setting": "hospital-employed",
+   "postingUrl": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=seha%20abu%20dhabi%20services%20oracle%20cloud%20recruiting%3A%3Aconsultant%20radiology%20breast%20imaging%3A%3Aabu%20dhabi"
+  },
+  {
+   "id": "society of thoracic radiology str jobs and fellowships::thoracic radiologist::",
+   "title": "Thoracic Radiologist",
+   "org": "Society of Thoracic Radiology (STR) Jobs and Fellowships",
+   "location": "University of California, San Francisco",
+   "specialty": "radiology",
+   "score": 59,
+   "setting": "academic",
+   "postingUrl": "https://thoracicrad.org/?p=6127",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=society%20of%20thoracic%20radiology%20str%20jobs%20and%20fellowships%3A%3Athoracic%20radiologist%3A%3A"
+  },
+  {
+   "id": "society of skeletal radiology ssr job opportunities::radsource msk teleradiologist::",
+   "title": "Radsource – MSK Teleradiologist",
+   "org": "Society of Skeletal Radiology (SSR) Job Opportunities",
+   "location": "Remote",
+   "specialty": "radiology",
+   "score": 57,
+   "setting": "private",
+   "postingUrl": "https://skeletalrad.org/radsource-msk-teleradiologist-2/",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=society%20of%20skeletal%20radiology%20ssr%20job%20opportunities%3A%3Aradsource%20msk%20teleradiologist%3A%3A"
+  },
+  {
+   "id": "mediclinic city::consultant radiologist::dubai",
+   "title": "Consultant Radiologist",
+   "org": "Mediclinic City Hospital",
+   "location": "Dubai, AE",
+   "specialty": "radiology",
+   "score": 56,
+   "setting": "hospital-employed",
+   "postingUrl": "https://careers.mediclinic.com/MiddleEast/job/Mediclinic-City-Hospital-Consultant-Radiologist-Duba-505004/1468413433/",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=mediclinic%20city%3A%3Aconsultant%20radiologist%3A%3Adubai"
+  },
+  {
+   "id": "::specialty physician diagnostic radiologist::",
+   "title": "Specialty Physician - Diagnostic Radiologist",
+   "org": "University Health",
+   "location": "Pleasanton, Atascosa County",
+   "specialty": "radiology",
+   "score": 56,
+   "setting": "academic",
+   "postingUrl": "https://www.adzuna.com/land/ad/5986775433?se=PMu_yNMC8hG9T98GgRMdPQ&utm_medium=api&utm_source=d24d468b&v=A15EF1D7C2B2EB9DE45E2888E8D48EAA67B23AAE",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=%3A%3Aspecialty%20physician%20diagnostic%20radiologist%3A%3A"
+  },
+  {
+   "id": "uva::diagnostic radiology::manassas",
+   "title": "Diagnostic Radiology",
+   "org": "UVA Health",
+   "location": "Manassas, VA",
+   "specialty": "radiology",
+   "score": 54,
+   "setting": "hospital-employed",
+   "postingUrl": "https://careers.jamanetwork.com/job/110701636/diagnostic-radiology/?TrackID=24&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=general",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=uva%3A%3Adiagnostic%20radiology%3A%3Amanassas"
+  },
+  {
+   "id": "optigy::physician radiology wisconsin locum tenens diagnostic radiologist md do mount pleasant wi job::",
+   "title": "Physician / Radiology / Wisconsin / Locum tenens / Diagnostic Radiologist MD/DO - Mount Pleasant, WI Job",
    "org": "Optigy Group",
    "location": "Remote",
    "specialty": "radiology",
-   "score": 59,
+   "score": 54,
    "setting": "hospital-employed",
-   "postingUrl": "https://www.adzuna.com/land/ad/6005760766?se=0pyUWUj98RGnXsKDd3zf8A&utm_medium=api&utm_source=d24d468b&v=ED02EB65D4253204A4ECCEF85E5CAF2D15CED020",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=optigy%3A%3Adiagnostic%20radiologist%20md%20do%3A%3A"
+   "postingUrl": "https://www.adzuna.com/land/ad/6023302423?se=9Iy4ydMC8hGnPs-gTvHJ4A&utm_medium=api&utm_source=d24d468b&v=8C7C4218D40A1CCD3ADCE2AD781E02AE75120B15",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=optigy%3A%3Aphysician%20radiology%20wisconsin%20locum%20tenens%20diagnostic%20radiologist%20md%20do%20mount%20pleasant%20wi%20job%3A%3A"
   },
   {
-   "id": "url https www doccafe com job physician radiology 20192414 body imaging teleradiologist position part time flexible work from anywhere::body imaging teleradiologist position part time flexible work from anywhere::",
-   "title": "Body Imaging Teleradiologist Position - Part Time/Flexible/Work from Anywhere",
+   "id": "url https www doccafe com job physician radiology 20264078 per diem interventional radiologist temple philadelphia pa::per diem interventional radiologist temple university hospital::philadelphia",
+   "title": "Per Diem Interventional Radiologist – Temple University Hospital",
    "org": null,
-   "location": "Remote",
+   "location": "Philadelphia, PA",
    "specialty": "radiology",
-   "score": 57,
-   "setting": "hospital-employed",
-   "postingUrl": "https://www.doccafe.com/job/physician/radiology/20192414/body-imaging-teleradiologist-position-part-time-flexible-work-from-anywhere",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20www%20doccafe%20com%20job%20physician%20radiology%2020192414%20body%20imaging%20teleradiologist%20position%20part%20time%20flexible%20work%20from%20anywhere%3A%3Abody%20imaging%20teleradiologist%20position%20part%20time%20flexible%20work%20from%20anywhere%3A%3A"
-  },
-  {
-   "id": "url https www doccafe com job physician radiology 20206143 body imaging radiologist part time flexible teleradiology::body imaging radiologist part time flexible teleradiology::",
-   "title": "Body Imaging Radiologist - Part Time/Flexible Teleradiology",
-   "org": null,
-   "location": "Remote",
-   "specialty": "radiology",
-   "score": 57,
-   "setting": "hospital-employed",
-   "postingUrl": "https://www.doccafe.com/job/physician/radiology/20206143/body-imaging-radiologist-part-time-flexible-teleradiology",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20www%20doccafe%20com%20job%20physician%20radiology%2020206143%20body%20imaging%20radiologist%20part%20time%20flexible%20teleradiology%3A%3Abody%20imaging%20radiologist%20part%20time%20flexible%20teleradiology%3A%3A"
-  },
-  {
-   "id": "url https www doccafe com job physician radiology 20214810 body imaging teleradiologist opportunity remote part time flexible::body imaging teleradiologist opportunity remote part time flexible::",
-   "title": "Body Imaging Teleradiologist Opportunity - Remote/Part Time/Flexible",
-   "org": null,
-   "location": "Remote",
-   "specialty": "radiology",
-   "score": 57,
-   "setting": "hospital-employed",
-   "postingUrl": "https://www.doccafe.com/job/physician/radiology/20214810/body-imaging-teleradiologist-opportunity-remote-part-time-flexible",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20www%20doccafe%20com%20job%20physician%20radiology%2020214810%20body%20imaging%20teleradiologist%20opportunity%20remote%20part%20time%20flexible%3A%3Abody%20imaging%20teleradiologist%20opportunity%20remote%20part%20time%20flexible%3A%3A"
-  },
-  {
-   "id": "url https www doccafe com job physician radiology 20187266 body imaging teleradiologist position part time flexible work from anywhere::body imaging teleradiologist position part time flexible work from anywhere::",
-   "title": "Body Imaging Teleradiologist Position - Part Time/Flexible/Work from Anywhere",
-   "org": null,
-   "location": "Remote",
-   "specialty": "radiology",
-   "score": 57,
-   "setting": "hospital-employed",
-   "postingUrl": "https://www.doccafe.com/job/physician/radiology/20187266/body-imaging-teleradiologist-position-part-time-flexible-work-from-anywhere",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20www%20doccafe%20com%20job%20physician%20radiology%2020187266%20body%20imaging%20teleradiologist%20position%20part%20time%20flexible%20work%20from%20anywhere%3A%3Abody%20imaging%20teleradiologist%20position%20part%20time%20flexible%20work%20from%20anywhere%3A%3A"
-  },
-  {
-   "id": "url https www doccafe com job physician radiology 20192381 body imaging teleradiologist position part time flexible work from anywhere::body imaging teleradiologist position part time flexible work from anywhere::",
-   "title": "Body Imaging Teleradiologist Position- Part Time/Flexible/Work from Anywhere",
-   "org": null,
-   "location": "Remote",
-   "specialty": "radiology",
-   "score": 57,
-   "setting": "hospital-employed",
-   "postingUrl": "https://www.doccafe.com/job/physician/radiology/20192381/body-imaging-teleradiologist-position-part-time-flexible-work-from-anywhere",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20www%20doccafe%20com%20job%20physician%20radiology%2020192381%20body%20imaging%20teleradiologist%20position%20part%20time%20flexible%20work%20from%20anywhere%3A%3Abody%20imaging%20teleradiologist%20position%20part%20time%20flexible%20work%20from%20anywhere%3A%3A"
-  },
-  {
-   "id": "url https www doccafe com job physician radiology 20192405 body imaging teleradiologist opportunity remote part time flexible::body imaging teleradiologist opportunity remote part time flexible::",
-   "title": "Body Imaging Teleradiologist Opportunity - Remote/Part Time/Flexible",
-   "org": null,
-   "location": "Remote",
-   "specialty": "radiology",
-   "score": 57,
-   "setting": "hospital-employed",
-   "postingUrl": "https://www.doccafe.com/job/physician/radiology/20192405/body-imaging-teleradiologist-opportunity-remote-part-time-flexible",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20www%20doccafe%20com%20job%20physician%20radiology%2020192405%20body%20imaging%20teleradiologist%20opportunity%20remote%20part%20time%20flexible%3A%3Abody%20imaging%20teleradiologist%20opportunity%20remote%20part%20time%20flexible%3A%3A"
-  },
-  {
-   "id": "url https www doccafe com job physician radiology 20192409 body imaging teleradiologist position part time flexible work from anywhere::body imaging teleradiologist position part time flexible work from anywhere::",
-   "title": "Body Imaging Teleradiologist Position - Part Time/Flexible/Work from Anywhere",
-   "org": null,
-   "location": "Remote",
-   "specialty": "radiology",
-   "score": 57,
-   "setting": "hospital-employed",
-   "postingUrl": "https://www.doccafe.com/job/physician/radiology/20192409/body-imaging-teleradiologist-position-part-time-flexible-work-from-anywhere",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20www%20doccafe%20com%20job%20physician%20radiology%2020192409%20body%20imaging%20teleradiologist%20position%20part%20time%20flexible%20work%20from%20anywhere%3A%3Abody%20imaging%20teleradiologist%20position%20part%20time%20flexible%20work%20from%20anywhere%3A%3A"
-  },
-  {
-   "id": "url https www doccafe com job physician radiology 20192412 body imaging teleradiologist position part time flexible work from anywhere::body imaging teleradiologist position part time flexible work from anywhere::",
-   "title": "Body Imaging Teleradiologist Position - Part Time/Flexible/Work from Anywhere",
-   "org": null,
-   "location": "Remote",
-   "specialty": "radiology",
-   "score": 57,
-   "setting": "hospital-employed",
-   "postingUrl": "https://www.doccafe.com/job/physician/radiology/20192412/body-imaging-teleradiologist-position-part-time-flexible-work-from-anywhere",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20www%20doccafe%20com%20job%20physician%20radiology%2020192412%20body%20imaging%20teleradiologist%20position%20part%20time%20flexible%20work%20from%20anywhere%3A%3Abody%20imaging%20teleradiologist%20position%20part%20time%20flexible%20work%20from%20anywhere%3A%3A"
-  },
-  {
-   "id": "url https www doccafe com job physician radiology 20199461 body imaging teleradiologist position part time flexible work from anywhere::body imaging teleradiologist position part time flexible work from anywhere::",
-   "title": "Body Imaging Teleradiologist Position- Part Time/Flexible/Work from Anywhere",
-   "org": null,
-   "location": "Remote",
-   "specialty": "radiology",
-   "score": 57,
-   "setting": "hospital-employed",
-   "postingUrl": "https://www.doccafe.com/job/physician/radiology/20199461/body-imaging-teleradiologist-position-part-time-flexible-work-from-anywhere",
-   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20www%20doccafe%20com%20job%20physician%20radiology%2020199461%20body%20imaging%20teleradiologist%20position%20part%20time%20flexible%20work%20from%20anywhere%3A%3Abody%20imaging%20teleradiologist%20position%20part%20time%20flexible%20work%20from%20anywhere%3A%3A"
+   "score": 50,
+   "setting": "academic",
+   "postingUrl": "https://www.doccafe.com/job/physician/radiology/20264078/per-diem-interventional-radiologist-temple-university-hospital-philadelphia-pa",
+   "boardUrl": "https://tandem-rs.vercel.app/#role=url%20https%20www%20doccafe%20com%20job%20physician%20radiology%2020264078%20per%20diem%20interventional%20radiologist%20temple%20philadelphia%20pa%3A%3Aper%20diem%20interventional%20radiologist%20temple%20university%20hospital%3A%3Aphiladelphia"
   }
  ],
  "topTogether": [
   {
    "label": "Abu Dhabi, UAE",
-   "score": 67,
+   "score": 68,
    "vascularCount": 1,
-   "radiologyCount": 2,
+   "radiologyCount": 3,
    "sameOrg": true
-  },
-  {
-   "label": "Austin, TX",
-   "score": 64,
-   "vascularCount": 4,
-   "radiologyCount": 2,
-   "sameOrg": false
   },
   {
    "label": "Sacramento, CA",
@@ -301,17 +272,17 @@
    "sameOrg": false
   },
   {
-   "label": "Hyannis, MA",
-   "score": 59,
-   "vascularCount": 1,
-   "radiologyCount": 1,
+   "label": "Austin, TX",
+   "score": 62,
+   "vascularCount": 2,
+   "radiologyCount": 2,
    "sameOrg": false
   },
   {
-   "label": "New York City, NY",
-   "score": 52,
-   "vascularCount": 2,
-   "radiologyCount": 2,
+   "label": "Hyannis, MA",
+   "score": 58,
+   "vascularCount": 1,
+   "radiologyCount": 1,
    "sameOrg": false
   }
  ]
